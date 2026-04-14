@@ -1,1 +1,1 @@
-# pgo6
+The company delivers small web and mobile projects. The team includes developers and testers. Every employee has shared information such as an identifier, first name, last name, and base salary, but different roles also have their own data and present their responsibilities differently. The company owner wants a simple program that can show the team structure and summarize the monthly labor cost.
